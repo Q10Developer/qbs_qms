@@ -1,0 +1,19 @@
+{
+ "app": "qbs_qms",
+ "bg_color": "gray",
+ "creation": "2026-03-06 14:45:17.725876",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon_type": "App",
+ "idx": 0,
+ "label": "QMS",
+ "link_type": "External",
+ "modified": "2026-03-06 14:52:27.165496",
+ "modified_by": "Administrator",
+ "name": "QMS",
+ "owner": "Administrator",
+ "restrict_removal": 0,
+ "roles": [],
+ "standard": 1
+}

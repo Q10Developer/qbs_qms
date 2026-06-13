@@ -1,0 +1,73 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-09 15:14:04.682594",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "design_input",
+  "design_output",
+  "verification_record",
+  "validation_record",
+  "trace_status"
+ ],
+ "fields": [
+  {
+   "fieldname": "design_input",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Design Input",
+   "options": "Design Input Register",
+   "reqd": 1
+  },
+  {
+   "fieldname": "design_output",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Design Output",
+   "options": "Design Output Register",
+   "reqd": 1
+  },
+  {
+   "fieldname": "verification_record",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "label": "Verification Record",
+   "options": "Design Verification"
+  },
+  {
+   "fieldname": "validation_record",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "label": "Validation Record",
+   "options": "Design Validation"
+  },
+  {
+   "fieldname": "trace_status",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Trace Status",
+   "options": "\nNot Mapped\nPartially Mapped\nFully Mapped\nVerification Pending\nValidation Pending\nCompleted\nClosed",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-03-11 12:56:29.567023",
+ "modified_by": "Administrator",
+ "module": "Design and Development",
+ "name": "Design Traceability Matrix",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

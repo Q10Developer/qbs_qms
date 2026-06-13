@@ -1,0 +1,22 @@
+{
+ "app": "qbs_qms",
+ "bg_color": "gray",
+ "creation": "2026-03-06 14:30:24.534925",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon_type": "Link",
+ "idx": 0,
+ "label": "QMS Core",
+ "link_to": "QMS Core",
+ "link_type": "Workspace Sidebar",
+ "modified": "2026-03-06 14:52:40.602531",
+ "modified_by": "Administrator",
+ "name": "QMS Core",
+ "owner": "Administrator",
+ "parent_icon": "QMS",
+ "restrict_removal": 0,
+ "roles": [],
+ "sidebar": "QMS Core",
+ "standard": 1
+}

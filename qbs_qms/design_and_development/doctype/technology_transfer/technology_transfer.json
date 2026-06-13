@@ -1,0 +1,117 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-09 15:11:39.632248",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_yx7e",
+  "design_project",
+  "process_documents",
+  "transfer_status",
+  "amended_from",
+  "column_break_mhem",
+  "receiving_department",
+  "transfer_type",
+  "training_conducted"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_yx7e",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Technology Transfer",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "design_project",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Design Project",
+   "options": "Design Project",
+   "reqd": 1
+  },
+  {
+   "fieldname": "process_documents",
+   "fieldtype": "Attach",
+   "label": "Process Documents",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_mhem",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "receiving_department",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Receiving Department",
+   "options": "Department",
+   "reqd": 1
+  },
+  {
+   "fieldname": "transfer_type",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Transfer Type",
+   "options": "\nR&D to Manufacturing\nR&D to Service Team\nR&D to Quality Control\nEngineering to Production\nEngineering to Maintenance\nPrototype to Production\nTechnology Upgrade\nProcess Transfer\nService Deployment\nOther",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "training_conducted",
+   "fieldtype": "Check",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Training Conducted"
+  },
+  {
+   "fieldname": "transfer_status",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Transfer Status",
+   "options": "\nPlanned\nDocumentation Preparation\nTraining in Progress\nTrial Production\nUnder Evaluation\nCompleted\nOn Hold\nCancelled",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-03-11 13:03:49.115017",
+ "modified_by": "Administrator",
+ "module": "Design and Development",
+ "name": "Technology Transfer",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

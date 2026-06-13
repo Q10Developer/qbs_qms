@@ -1,0 +1,106 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-09 15:11:22.582579",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_laid",
+  "prototype_reference",
+  "capa_required",
+  "amended_from",
+  "column_break_ztip",
+  "evaluation_date",
+  "qc_result",
+  "derivation_observed"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_laid",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Pilot Evaluation Report",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "prototype_reference",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Prototype Reference",
+   "options": "Prototype and Pilot Build",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "capa_required",
+   "fieldtype": "Check",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "CAPA Required"
+  },
+  {
+   "fieldname": "column_break_ztip",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "evaluation_date",
+   "fieldtype": "Datetime",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "Evaluation Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "qc_result",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "label": "QC Result",
+   "options": "\nAccepted\nAccepted with Deviation\nRejected\nRework Required\nUnder Investigation\nRetest Required",
+   "reqd": 1
+  },
+  {
+   "fieldname": "derivation_observed",
+   "fieldtype": "Text",
+   "in_filter": 1,
+   "label": "Derivation Observed"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-03-11 13:01:19.576774",
+ "modified_by": "Administrator",
+ "module": "Design and Development",
+ "name": "Pilot Evaluation Report",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
