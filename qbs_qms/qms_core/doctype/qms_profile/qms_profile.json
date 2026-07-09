@@ -1,5 +1,6 @@
 {
  "actions": [],
+ "allow_bulk_edit": 1,
  "allow_rename": 1,
  "autoname": "format:QMS Profile-{company}",
  "creation": "2026-02-18 21:00:08.478679",
@@ -22,7 +23,7 @@
    "fieldname": "company",
    "fieldtype": "Link",
    "label": "Company",
-   "options": "Company"
+   "options": "QMS Company"
   },
   {
    "fieldname": "qms_scope",
@@ -79,11 +80,11 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-02-18 21:10:49.400994",
+ "modified": "2026-06-30 17:22:11.329775",
  "modified_by": "Administrator",
  "module": "QMS Core",
  "name": "QMS Profile",
- "naming_rule": "Expression",
+ "naming_rule": "Expression (old style)",
  "owner": "Administrator",
  "permissions": [
   {
